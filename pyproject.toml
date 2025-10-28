@@ -3,7 +3,7 @@ requires = ["setuptools>=61.0", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "monarch-mcp-server"
+name = "iflow-mcp_monarch-mcp-server"
 version = "0.1.0"
 description = "Model Context Protocol (MCP) server for Monarch Money personal finance platform"
 readme = "README.md"
